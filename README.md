@@ -44,6 +44,10 @@ As of version 2.0.0, breadcrumb appearance is provided by a standard stylesheet 
 
 ## Changelog
 
+### [Version 2.0.1](https://github.com/azurecurve/azrcrv-breadcrumbs/releases/tag/v2.0.1)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.0](https://github.com/azurecurve/azrcrv-breadcrumbs/releases/tag/v2.0.0)
 
 * Rebuilt to match the current azurecurve plugin architecture (namespaced code, settings/menu split across includes files, tabbed admin UI matching the rest of the azurecurve plugin family).
